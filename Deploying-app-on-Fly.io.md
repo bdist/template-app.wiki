@@ -16,4 +16,4 @@ Additional resources are billed at the usage-based pricing detailed [here](https
 
 ### What is missing
 
-* 1 [PostgreSQL Database Server](https://github.com/bdist/app/wiki/PostgreSQL-Database-Server)
+* 1 PostgreSQL Server [Free @ Tecnico](https://github.com/bdist/app/wiki/PostgreSQL-Server-@-Tecnico)
