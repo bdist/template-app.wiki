@@ -14,6 +14,8 @@ Additional resources are billed at the usage-based pricing detailed [here](https
 * <1GB persistent volume storage (total)
 * <20GB outbound data transfer
 
+Our app can easily be supported using only free allowances.
+
 ### What is missing
 
 * 1 PostgreSQL Server [Free @ Tecnico](https://github.com/bdist/app/wiki/PostgreSQL-Server-@-Tecnico)
