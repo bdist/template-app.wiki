@@ -13,3 +13,7 @@ Additional resources are billed at the usage-based pricing detailed [here](https
 * 1 shared-cpu-1x 256mb VM
 * <1GB persistent volume storage (total)
 * <20GB outbound data transfer
+
+### What is missing
+
+* 1 [PostgreSQL Database Server](https://github.com/bdist/app/wiki/PostgreSQL-Database-Server)
