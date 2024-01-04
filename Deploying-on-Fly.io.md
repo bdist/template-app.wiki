@@ -6,7 +6,7 @@ Resources included for free on all plans:
 * 3GB persistent volume storage (total)
 * 160GB outbound data transfer
 
-Additional resources are billed at the usage-based pricing detailed below.
+Additional resources are billed at the usage-based pricing detailed [here](https://fly.io/docs/about/pricing/#fly-machines).
 
 ### What we need
 
