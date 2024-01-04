@@ -7,3 +7,9 @@ Resources included for free on all plans:
 * 160GB outbound data transfer
 
 Additional resources are billed at the usage-based pricing detailed below.
+
+### What we need
+
+* 1 shared-cpu-1x 256mb VM
+* <1GB persistent volume storage (total)
+* <20GB outbound data transfer
