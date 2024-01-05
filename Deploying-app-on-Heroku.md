@@ -1,3 +1,21 @@
+### Free allowances
+
+Resources included for free on all plans:
+
+* Nothing
+
+### What we need
+
+* 1 Basic $7/dyno per month (recommended)
+OR
+* 1 Eco $5 for 1000 dyno hours/month
+
+### What is missing
+
+* 1 PostgreSQL Server [Free @ Tecnico](https://github.com/bdist/app/wiki/PostgreSQL-Server-@-Tecnico)
+
+## Deploy steps
+
 1. [Signup to Heroku](https://signup.heroku.com/)
 
 2. Install the [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli#install-the-heroku-cli)
