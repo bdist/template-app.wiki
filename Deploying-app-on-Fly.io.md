@@ -22,8 +22,6 @@ Our app can easily be supported using only free allowances.
 
 ## Deploy steps
 
-## Deploy on Fly.io (Optional)
-
 1. [Signup to Fly.io](https://fly.io/app/sign-up/)
 
 2. Install the [Fly.io CLI](https://fly.io/docs/hands-on/install-flyctl/)
