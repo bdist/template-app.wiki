@@ -1,5 +1,3 @@
-## Deploy on Heroku (Optional)
-
 1. [Signup to Heroku](https://signup.heroku.com/)
 
 2. Install the [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli#install-the-heroku-cli)
