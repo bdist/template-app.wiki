@@ -1,3 +1,5 @@
+### Configure the app to use PostgreSQL Server @ Tecnico
+
 We will set the `DATABASE_URL` to use the database from Tecnico. Note that you need to replace `istID` and `pgpass` using your information.
 
 If using Fly.io
